@@ -1,23 +1,32 @@
+
 import logo from './logo.svg';
 import './App.css';
+import Header from "./Header";
+import Post from "./Post";
+import SideMenu from './SideMenu';
 
 function App() {
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      <Header />
+      <div style={{display: "flex", justifyContent:"center"}}>
+      <div style={{display:"flex" , width:"60%"}}>
+      <div style={{width:"70%"}}>
+      <Post/>
+      <Post/>
+      <Post/>
+      <Post/>
+      <Post/>
+      <Post/>
+      <Post/>
+      <Post/>
+      <Post/>
+      </div>
+      <div style={{width: "30%"}}>
+        <SideMenu />
+      </div>
+      </div>
+      </div>
     </div>
   );
 }
