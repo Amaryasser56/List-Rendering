@@ -1,7 +1,10 @@
 
 import "./TagButtonStyle.css";
-export default function TagButton(){
+export default function TagButton({title="no title",children}){
     return(
-       <button className="tagButton">Click Me</button>
+       <button className="tagButton">
+        {title}
+        {children}
+       </button>
 )
 }
